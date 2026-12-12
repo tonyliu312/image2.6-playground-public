@@ -1,0 +1,4 @@
+interface:
+  display_name: "国漫动态诗画"
+  short_description: "用六组国漫画面、行楷题字、动态光影与自选配乐制作宽银幕短片"
+  default_prompt: "用 $guoman-lyric-film 制作一支国漫动态诗画短片，按我的文案安排六镜和出字节奏，导出预览与 MP4。"

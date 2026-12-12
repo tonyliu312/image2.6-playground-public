@@ -1,0 +1,13 @@
+{
+  "fps": 24,
+  "seal": "照月",
+  "fonts": {},
+  "shots": [
+    {"seconds": 4, "line": "风吹第一枝", "title": "梅开", "subtitle": "The first bloom", "at": [0.15, 0.88, 1.52]},
+    {"seconds": 4, "line": "山色入夜", "title": "月明", "subtitle": "Moon over the ridge", "at": [0.17, 0.80, 1.60]},
+    {"seconds": 4, "line": "指尖留不住", "title": "流萤", "subtitle": "A spark takes flight", "at": [0.12, 1.05, 1.61]},
+    {"seconds": 3, "line": "闭眼听见", "title": "春水", "subtitle": "The river wakes", "at": [0.10, 0.48, 1.13]},
+    {"seconds": 4, "line": "万家灯下", "title": "回眸", "subtitle": "A glance across the lights", "at": [0.10, 0.76, 1.67]},
+    {"seconds": 5, "line": "", "title": "山河照月", "subtitle": "The mountains hold the moon", "at": [0, 1.22, 2.10]}
+  ]
+}
